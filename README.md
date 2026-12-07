@@ -12,17 +12,6 @@ I'm a **Computer Science student @ UBC (Expected May 2028)** based in **Vancouve
 
 ---
 
-## Experience highlight: Ericsson (Agentic dev workflow + evals)
-
-On the Cloud RAN team, building AI developer automation for the ENI platform.
-
-- Co-built an agentic Jira-to-MR workflow on Amazon Bedrock: a custom tool-use agent loop, Jira/GitLab MCP tools and a GitLab CI fix-until-green loop, cutting median ticket-to-review time by ~20%
-- Built **TicketBench**: ~400 closed Jira tickets replayed through GitLab CI in fresh sandboxes, scored by hidden tests and a confidence-gated LLM judge; the baseline clears 48% of tickets under pass^3
-- Built LLM-guided tuning (GEPA/DSPy for prompts, Optuna for model and tool search), raising pass^3 from 48% to 57% on a frozen holdout
-- Integrated Argo CD into GitLab CI/CD so each open merge request gets an ephemeral Kubernetes pod for live build checks
-
----
-
 ## Featured: Vetra (iOS + Firmware + AWS)
 
 A full-stack product spanning **hardware**, **mobile**, and **cloud**.
@@ -51,17 +40,6 @@ A full-stack product spanning **hardware**, **mobile**, and **cloud**.
 - Pure Swift core with no platform imports, so the same pipeline runs live, in replay and in tests on Linux
 - `motolog` CLI replays recorded rides; config is versioned into every log so a run replays exactly
 - Tested on a real bike; published as a reference project
-
----
-
-## Experience highlight: Nokia (Agentic RAG + Infra)
-
-Built a prototype **agentic pre-diagnostic workflow** for Kafka alarms in Nokia's NSP.
-
-- LangGraph + ReAct workflows with human-in-the-loop interrupts + guardrails
-- MCP tool servers wrapping SSH / Kafka / PostgreSQL into a reusable tool layer
-- pgvector RAG over runbooks; evaluated retrieval quality (Recall@k / nDCG) + evidence checks
-- CI/CD pipelines; published to ACR + deployed on Azure Container Apps
 
 ---
 
